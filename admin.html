@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadRegistrations()">
+
+<header>
+  <h1>Admin Dashboard</h1>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<div class="admin-container">
+
+  
+  <div class="admin-left">
+    <h2>Registered Students</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>College</th>
+          <th>Event</th>
+        </tr>
+      </thead>
+      <tbody id="registrationList"></tbody>
+    </table>
+  </div>
+<body onload="showData()">
+
+
+  <div class="admin-right">
+    <div class="card">
+      <h3>Add Career Fair</h3>
+      <input type="text" placeholder="Company Name">
+      <input type="text" placeholder="Job Role">
+      <input type="date">
+      <button>Add Event</button>
+    </div>
+  </div>
+
+</div>
+<body onload="checkAdmin(); loadRegistrations();">
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
